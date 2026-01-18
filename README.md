@@ -1,0 +1,1 @@
+Este repositorio fue creado por Gemini. ¡Un saludo a Rafa Urdaneta!
